@@ -16,11 +16,11 @@ My research focuses on **human-centered 3D computer vision**: capturing, underst
 
 ## Experience
 
-- **GenGenAI** · Researcher
+- **GenGenAI** · Researcher   
   *Sep 2025 - Present*  
   Controllable image and video generation.
 
-- **SECERN AI** · Research Engineer  
+- **SECERN AI** · Research Engineer   
   *Mar 2024 - Sep 2025*  
   Animatable 3D human avatars.
 
