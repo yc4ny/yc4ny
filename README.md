@@ -16,7 +16,7 @@ My research focuses on **human-centered 3D computer vision**: capturing, underst
 
 ## Experience
 
-- **GenGenAI** · Algorithm Engineer  
+- **GenGenAI** · Researcher
   *Sep 2025 - Present*  
   Controllable image and video generation.
 
