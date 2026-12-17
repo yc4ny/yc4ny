@@ -6,7 +6,7 @@ My research focuses on **human-centered 3D computer vision**: capturing, underst
 
 - **LEGO: A Lifting-Free Approach for Exocentric-to-Egocentric Video Generation**  
   Suhwan Cho\*, **Yonwoo Choi\***, Soongjin Kim\*, Jicheol Park, Taegyu Lim  
-  arXiv preprint, 2026 · \* Equal contribution  
+  ICLR 2027 · \* Equal contribution  
   [Paper](https://arxiv.org/abs/2610.12442) · [Project](https://suhwan-cho.github.io/LEGO/) · [Code](https://github.com/suhwan-cho/LEGO)
 
 - **SVAD: From Single Image to 3D Avatar via Synthetic Data Generation with Video Diffusion and Data Augmentation**  
